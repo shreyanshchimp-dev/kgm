@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7f2">
+<meta name="description" content="Explore the KGM Group property investment opportunity featured in the advertisement. Request the project, rental and investment details directly on WhatsApp.">
+<meta property="og:title" content="KGM Group — Property, with a clearer perspective.">
+<meta property="og:description" content="Explore the advertised property investment opportunity and request complete details.">
+<meta property="og:type" content="website">
+<title>KGM Group — Property, with a clearer perspective.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --paper:#f5f7f2;--white:#fff;--ink:#18231d;--muted:#737d75;--line:#dfe5dc;
+ --green:#cfe4d2;--green2:#e7f0e5;--lime:#b9d879;--gold:#c6a45b;--dark:#15221b;
+ --radius:24px;--max:1240px;--shadow:0 22px 70px rgba(24,35,29,.09)
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}
+a{color:inherit;text-decoration:none}button,input{font:inherit}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+.serif{font-family:"Playfair Display",serif}
+.eyebrow{font-size:10px;letter-spacing:.17em;text-transform:uppercase;font-weight:800;color:#728274}
+.topnote{background:var(--dark);color:#e6eee5;text-align:center;padding:9px 14px;font-size:10px;letter-spacing:.12em}
+.topnote b{color:#d5e8b3}
+header{position:sticky;top:0;z-index:20;background:rgba(245,247,242,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(24,35,29,.08)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px}.brand img{width:54px;height:50px;object-fit:contain}.brand span{font:800 12px Manrope;letter-spacing:.16em}
+.navlinks{display:flex;gap:28px;font-size:12px;color:#59645c}.navlinks a:hover{color:#1e6b43}
+.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:14px 20px;background:var(--dark);color:white;font-size:12px;font-weight:800;cursor:pointer;transition:transform .25s,background .25s,box-shadow .25s}
+.navcta:hover,.btn:hover{transform:translateY(-2px);background:#2e4938;box-shadow:0 10px 25px #18231d22}
+.hero{padding:36px 0 64px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#d9ebd6 0,rgba(217,235,214,0) 70%);right:-120px;top:-160px;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:30px;align-items:center;position:relative}
+.hero-copy{padding:22px 0 10px}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid #d7e0d5;border-radius:99px;padding:8px 12px;color:#607265;background:#ffffff9c;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.pill i{width:7px;height:7px;border-radius:50%;background:#83ae73;box-shadow:0 0 0 4px #83ae7322}
+h1{font:600 clamp(46px,6vw,78px)/.99 "Manrope",sans-serif;letter-spacing:-.075em;margin:25px 0 20px;max-width:700px}
+h1 em{font-family:"Playfair Display",serif;font-weight:500;color:#64856c;letter-spacing:-.055em}
+.lede{font-size:15px;line-height:1.75;color:#657168;max-width:540px;margin:0 0 25px}
+.hero-metrics{display:grid;grid-template-columns:repeat(3,1fr);max-width:570px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;margin:26px 0}
+.metric{padding:0 15px;border-right:1px solid var(--line)}.metric:first-child{padding-left:0}.metric:last-child{border:0}
+.metric b{display:block;font:800 clamp(19px,2.3vw,27px) Manrope;letter-spacing:-.06em}
+.metric span{display:block;font-size:9px;line-height:1.4;color:#7d887f;margin-top:5px;text-transform:uppercase;letter-spacing:.1em}
+.hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.subtle-link{font-size:12px;color:#526358;border-bottom:1px solid #a7b5a6;padding:8px 0}
+.micro{font-size:10px;color:#89938a;margin-top:14px}
+.hero-visual{position:relative;min-height:520px;border-radius:30px;background:#dfeae0;padding:12px;overflow:hidden}
+.presenter{width:100%;height:496px;object-fit:cover;object-position:center 44%;border-radius:21px;display:block}
+.visual-tag{position:absolute;left:30px;top:30px;background:#f8faf5eF;border:1px solid #fff;border-radius:99px;padding:10px 14px;font-size:10px;font-weight:800;letter-spacing:.08em}
+.floating-stat{position:absolute;right:26px;top:78px;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);padding:17px 19px;border-radius:17px;box-shadow:var(--shadow);min-width:150px}
+.floating-stat small{font-size:9px;color:#7a857c;text-transform:uppercase;letter-spacing:.12em}.floating-stat strong{display:block;font:800 25px Manrope;letter-spacing:-.06em;margin-top:6px}
+.visual-bottom{position:absolute;left:25px;right:25px;bottom:25px;background:rgba(21,34,27,.91);color:#fff;border-radius:18px;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.visual-bottom small{font-size:9px;color:#c3d0c3;letter-spacing:.13em;text-transform:uppercase}.visual-bottom b{display:block;font-size:15px;margin-top:5px}.visual-bottom .arrow{width:38px;height:38px;border-radius:50%;background:#d7e8c5;color:#1b2b20;display:grid;place-items:center;font-size:18px}
+.form-wrap{margin:28px 0 0;position:relative;z-index:4}
+.lead-card{grid-template-columns:1fr;gap:12px;max-width:570px;padding:18px;background:rgba(255,255,255,.94);border:1px solid #e4eae1;border-radius:19px;box-shadow:0 16px 44px rgba(29,47,35,.075)}
+.lead-card .lead-copy b{font-size:15px}
+.lead-fields{grid-template-columns:1fr 1fr}
+.phone-field{display:flex;align-items:center;background:#f8faf6;border:1px solid #e0e6de;border-radius:11px;overflow:hidden}
+.phone-field:focus-within{border-color:#7c9b7c;box-shadow:0 0 0 3px #cfe4d255}
+.phone-field span{padding:0 0 0 12px;font-size:12px;color:#758077;font-weight:700}
+.phone-field input{border:0!important;background:transparent!important;box-shadow:none!important}
+.lead-card button{width:100%;min-height:47px}
+.consent{grid-column:auto;margin:0;font-size:9px;line-height:1.5}
+.form-foot{display:flex;align-items:center;gap:7px;font-size:9px;color:#829084}
+.form-foot svg{flex:0 0 auto}
+.lead-card{background:#fff;border:1px solid #e6ebe3;border-radius:19px;padding:18px;box-shadow:0 16px 44px rgba(29,47,35,.075);display:grid;grid-template-columns:1fr;align-items:stretch;gap:12px;max-width:570px}
+.lead-copy b{font:800 16px Manrope;letter-spacing:-.04em}.lead-copy p{font-size:10px;color:#7a857c;margin:5px 0 0}
+.lead-fields{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.lead-fields input{width:100%;min-width:0;border:1px solid #e0e6de;background:#f8faf6;border-radius:11px;padding:14px 13px;outline:none;font-size:12px}
+.lead-fields input:focus{border-color:#7c9b7c;box-shadow:0 0 0 3px #cfe4d255}\n.lead-fields .phone-field input{border:0;background:transparent;box-shadow:none;padding-left:7px}
+.lead-card button{white-space:nowrap}
+.consent{grid-column:auto;font-size:9px;color:#929b92;margin:0;line-height:1.5}
+.section{padding:100px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:34px}
+.section h2{font:600 clamp(34px,4.6vw,56px)/1.06 Manrope;letter-spacing:-.065em;margin:12px 0 0;max-width:650px}
+.section h2 em{font-family:"Playfair Display",serif;font-weight:500;color:#718e74}
+.section-intro{max-width:420px;color:#748077;font-size:13px;line-height:1.75}
+.bento{display:grid;grid-template-columns:1.12fr .88fr;gap:16px}
+.bento-main{background:var(--dark);color:#fff;border-radius:26px;padding:34px;min-height:310px;position:relative;overflow:hidden}
+.bento-main:after{content:"₹";position:absolute;right:10px;bottom:-105px;font:800 330px Manrope;color:#fff;opacity:.045}
+.bento-main small,.bento-card small{font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#b7c7b6;font-weight:800}
+.bento-main strong{display:block;font:800 clamp(48px,6.5vw,76px)/1 Manrope;letter-spacing:-.08em;margin:22px 0 12px;color:#e3efce}
+.bento-main p{max-width:440px;color:#bdc9bd;font-size:12px;line-height:1.7}
+.bento-side{display:grid;grid-template-rows:1fr 1fr;gap:16px}
+.bento-card{border-radius:24px;background:#e5eee2;padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.bento-card:nth-child(2){background:#f0eadb}
+.bento-card small{color:#77877a}.bento-card strong{font:800 clamp(30px,3.4vw,42px) Manrope;letter-spacing:-.07em;margin:12px 0}
+.bento-card p{font-size:11px;color:#758077;line-height:1.6;margin:0}
+.note{font-size:10px;color:#909a91;margin-top:15px;line-height:1.6}
+.benefits{background:#edf2eb}
+.benefit-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px;align-items:center}
+.benefit-image{height:570px;position:relative;border-radius:26px;overflow:hidden}
+.benefit-image img{width:100%;height:100%;object-fit:cover}
+.image-caption{position:absolute;left:18px;right:18px;bottom:18px;background:#fffE;border-radius:16px;padding:16px 18px;font-size:11px;color:#526157}
+.image-caption b{display:block;color:var(--ink);font-size:14px;margin-bottom:4px}
+.benefit-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.benefit{background:#fff;border:1px solid #e1e8df;border-radius:17px;padding:18px;min-height:135px}
+.benefit .num{font:800 10px Manrope;color:#91a88e;letter-spacing:.12em}.benefit b{display:block;font:700 15px Manrope;margin:13px 0 7px}
+.benefit p{font-size:10px;line-height:1.6;color:#7c877e;margin:0}
+.video-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:42px;align-items:center}
+.video-copy p{font-size:13px;color:#778178;line-height:1.8;max-width:400px;margin:18px 0 24px}
+.video-box{background:#dfe9dd;padding:12px;border-radius:25px}
+.video-box video{display:block;width:100%;max-height:540px;object-fit:contain;background:#101710;border-radius:17px}
+.location-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.location-card{background:#fff;border:1px solid #e5eae3;border-radius:20px;overflow:hidden}
+.location-card img{width:100%;height:190px;object-fit:cover;display:block}
+.location-card div{padding:17px 18px}.location-card b{font:700 14px Manrope}
+.location-card p{font-size:10px;color:#879187;margin:6px 0 0;line-height:1.5}
+.next-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.next-grid article{background:#fff;border:1px solid #e4eae1;border-radius:19px;padding:22px;min-height:175px}
+.next-grid article span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#e6efe3;color:#57735b;font:800 10px Manrope}
+.next-grid article b{display:block;font:700 15px Manrope;margin:18px 0 8px}
+.next-grid article p{font-size:11px;color:#7c877e;line-height:1.65;margin:0}
+.faq-area{background:#fff;border-radius:25px;padding:12px 25px}
+.faq{border-bottom:1px solid #e8ede6}.faq:last-child{border:0}
+.faq button{width:100%;display:flex;justify-content:space-between;gap:15px;padding:19px 0;border:0;background:none;text-align:left;font:700 13px Manrope;color:var(--ink);cursor:pointer}
+.faq button span:last-child{font-size:19px;color:#7f9a7f}
+.answer{display:none;padding:0 35px 18px 0;color:#778178;font-size:11px;line-height:1.8}.faq.open .answer{display:block}
+.final-cta{background:var(--dark);color:white;padding:62px 0;border-radius:28px;position:relative;overflow:hidden}
+.final-cta:after{content:"KGM";position:absolute;right:-20px;bottom:-75px;font:800 200px Manrope;color:#fff;opacity:.035}
+.final-inner{display:flex;align-items:center;justify-content:space-between;gap:25px;position:relative;z-index:1}
+.final-inner h2{font:600 clamp(32px,4vw,48px)/1.05 Manrope;letter-spacing:-.06em;margin:0;max-width:650px}
+.final-inner p{font-size:12px;color:#c1cdc1;margin:12px 0 0}
+.final-inner .btn{background:#d9e8c9;color:#1a2b1f}
+footer{padding:38px 0 110px}
+.footer-top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.footer-brand{display:flex;align-items:center;gap:12px}.footer-brand img{width:48px;height:45px;object-fit:contain}.footer-brand b{display:block;font:800 11px Manrope;letter-spacing:.16em}.footer-brand small{font-size:9px;color:#879187}
+.phones{display:flex;gap:20px;font-size:12px;font-weight:700}
+.disclaimer{font-size:9px;color:#929b92;line-height:1.75;padding-top:18px;max-width:1000px}
+.mobile-bar{display:none}
+html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+html.js .reveal.visible{opacity:1;transform:none}
+.architecture-grid .reveal:nth-child(2){transition-delay:.12s}
+.architecture-grid .reveal:nth-child(3){transition-delay:.22s}
+.location-grid .location-card:nth-child(2){transition-delay:.1s}
+.location-grid .location-card:nth-child(3){transition-delay:.2s}
+@media(prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr 1fr;gap:20px}.hero-visual{min-height:470px}.presenter{height:446px}.lead-card{max-width:100%}.benefit-grid{gap:25px}.benefit-image{height:500px}}
+@media(max-width:680px){
+ .wrap{width:min(100% - 30px,var(--max))}.topnote{font-size:8px}.nav{height:66px}.brand img{width:46px;height:43px}.navlinks{display:none}.navcta{padding:11px 14px;font-size:10px}
+ .hero{padding:25px 0 48px}.hero-grid{grid-template-columns:1fr;gap:20px}.hero-copy{padding:0}.hero h1{font-size:clamp(43px,12vw,62px);margin:20px 0 14px}.lede{font-size:13px;margin-bottom:18px}
+ .hero-metrics{margin:20px 0;padding:14px 0}.metric{padding:0 9px}.metric b{font-size:18px}.metric span{font-size:8px}
+ .hero-visual{min-height:390px;border-radius:23px;padding:9px}.presenter{height:372px;border-radius:17px}.visual-tag{top:20px;left:20px}.floating-stat{right:18px;top:70px;padding:12px 14px;min-width:125px}.floating-stat strong{font-size:21px}.visual-bottom{left:18px;right:18px;bottom:18px;padding:14px 15px}
+ .form-wrap{margin:20px 0 0}.lead-card{grid-template-columns:1fr;padding:16px;border-radius:18px;gap:11px}.lead-fields{grid-template-columns:1fr 1fr}.lead-card button{grid-column:auto;width:100%;padding:15px}.consent{grid-column:auto;margin:0}
+ .section{padding:70px 0}.section-head{display:block;margin-bottom:25px}.section-intro{margin-top:15px}.bento{grid-template-columns:1fr}.bento-main{min-height:260px;padding:26px}.bento-side{grid-template-columns:1fr 1fr;grid-template-rows:auto}.bento-card{min-height:175px;padding:19px}.bento-card strong{font-size:28px}
+ .benefit-grid,.video-grid{grid-template-columns:1fr;gap:25px}.benefit-image{height:420px}.benefit-list{gap:9px}.benefit{padding:14px;min-height:145px}.benefit b{font-size:13px}
+ .video-grid{gap:22px}.next-grid{grid-template-columns:1fr;gap:10px}.next-grid article{min-height:0;padding:18px}.next-grid article b{margin:12px 0 5px}.location-grid{grid-template-columns:1fr;gap:12px}.location-card{display:grid;grid-template-columns:115px 1fr}.location-card img{height:100%;min-height:110px}.location-card div{padding:15px}
+ .faq-area{padding:8px 17px}.faq button{font-size:12px}.final-cta{padding:38px 0;border-radius:20px}.final-inner{display:block}.final-inner .btn{margin-top:22px;width:100%}
+ .footer-top{align-items:flex-start;flex-direction:column}.phones{flex-wrap:wrap;gap:13px}.mobile-bar{display:grid;grid-template-columns:.85fr 1.15fr;position:fixed;z-index:30;bottom:0;left:0;right:0;padding:10px 13px calc(10px + env(safe-area-inset-bottom));background:#f5f7f2ee;backdrop-filter:blur(15px);border-top:1px solid #dfe5dc;gap:9px}
+ .mobile-bar a{display:flex;justify-content:center;align-items:center;padding:13px;border-radius:99px;font-size:10px;font-weight:800}.mobile-call{border:1px solid #cbd7ca}.mobile-enquire{background:var(--dark);color:white}
+ footer{padding-bottom:105px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+
+/* V6 — architecture-led visuals and restrained motion */
+.hero-visual.hero-building{min-height:590px;padding:0;background:#dfe8dc;isolation:isolate;box-shadow:0 24px 65px rgba(24,35,29,.12)}
+.building-main{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;border-radius:30px;animation:heroDrift 18s ease-in-out infinite alternate;transform:scale(1.035);z-index:-2}
+.visual-shade{position:absolute;inset:0;border-radius:30px;background:linear-gradient(180deg,rgba(12,24,16,.12) 0%,transparent 35%,rgba(12,24,16,.1) 55%,rgba(12,24,16,.58) 100%);z-index:-1}
+.hero-visual .visual-tag{background:rgba(250,252,247,.9);border:1px solid rgba(255,255,255,.7);box-shadow:0 8px 24px #10201418}
+.hero-visual .visual-tag span{color:var(--gold);padding:0 4px}
+.hero-visual .floating-stat{top:100px;right:25px;animation:floatSoft 6s ease-in-out infinite}
+.floating-stat em{display:block;font-style:normal;color:#879287;font-size:9px;margin-top:4px}
+.presenter-chip{position:absolute;left:25px;top:88px;display:flex;align-items:center;gap:10px;padding:8px 13px 8px 8px;background:rgba(255,255,255,.92);border:1px solid #ffffffb0;border-radius:15px;box-shadow:0 12px 35px #14251a24;backdrop-filter:blur(12px);animation:floatSoft 7s ease-in-out infinite reverse}
+.presenter-chip img{width:42px;height:42px;object-fit:cover;object-position:center 24%;border-radius:10px}
+.presenter-chip b,.presenter-chip small{display:block}.presenter-chip b{font:700 10px Manrope;color:#253329}.presenter-chip small{font-size:8px;color:#7e897f;margin-top:3px}
+.visual-bottom{background:rgba(20,34,26,.87);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.13)}
+.visual-caption{position:absolute;right:22px;bottom:103px;color:#ffffffd9;font-size:8px;letter-spacing:.04em;text-shadow:0 1px 8px #0008}
+.architecture-section{background:#eef3ec}
+.architecture-grid{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:245px 245px;gap:14px}
+.architecture-card{position:relative;border-radius:22px;overflow:hidden;min-height:0;background:#dce7da;isolation:isolate}
+.architecture-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(14,27,18,.62));z-index:-1;pointer-events:none}
+.architecture-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1);z-index:-2}
+.architecture-card:hover img{transform:scale(1.055)}
+.architecture-large{grid-row:span 2}
+.architecture-label{position:absolute;left:22px;right:22px;bottom:20px;color:#fff;display:flex;flex-direction:column;gap:7px}
+.architecture-label span{font-size:8px;letter-spacing:.16em;font-weight:800;color:#e1eddb}
+.architecture-label b{font:600 19px Manrope;letter-spacing:-.04em}
+.image-caption span{display:block;font-size:8px;color:#929b92;margin-top:5px}
+.bento-main,.bento-card,.benefit,.location-card,.next-grid article{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.bento-main:hover,.bento-card:hover,.benefit:hover,.location-card:hover,.next-grid article:hover{transform:translateY(-4px);box-shadow:0 16px 35px rgba(24,35,29,.08);border-color:#cfddce}
+.location-card img{transition:transform .8s ease}.location-card:hover img{transform:scale(1.04)}
+.btn,.navcta{position:relative;overflow:hidden}.btn:after,.navcta:after{content:"";position:absolute;inset:0;transform:translateX(-130%);background:linear-gradient(110deg,transparent,rgba(255,255,255,.2),transparent);transition:transform .65s}
+.btn:hover:after,.navcta:hover:after{transform:translateX(130%)}
+@keyframes heroDrift{0%{transform:scale(1.035) translate3d(0,0,0)}100%{transform:scale(1.10) translate3d(-1.1%,.7%,0)}}
+@keyframes floatSoft{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:900px){.hero-visual.hero-building{min-height:500px}.architecture-grid{grid-template-rows:210px 210px}}
+@media(max-width:680px){
+ .hero-visual.hero-building{min-height:420px;border-radius:23px}
+ .building-main,.visual-shade{border-radius:23px}
+ .hero-visual .visual-tag{top:17px;left:16px;font-size:8px}
+ .hero-visual .floating-stat{top:82px;right:15px;padding:11px 13px;min-width:120px}
+ .presenter-chip{top:78px;left:15px;gap:7px;padding:6px 9px 6px 6px}
+ .presenter-chip img{width:34px;height:34px}
+ .presenter-chip b{font-size:8px}.presenter-chip small{font-size:7px}
+ .visual-bottom{left:15px;right:15px;bottom:16px;padding:13px 14px}
+ .visual-caption{right:15px;bottom:88px;font-size:7px}
+ .architecture-grid{grid-template-columns:1fr 1fr;grid-template-rows:230px 170px;gap:9px}
+ .architecture-large{grid-column:span 2;grid-row:auto}
+ .architecture-card{border-radius:17px}
+ .architecture-label{left:14px;right:12px;bottom:13px}
+ .architecture-label b{font-size:14px}.architecture-label span{font-size:7px}
+}
+@media(prefers-reduced-motion:reduce){
+ .building-main,.presenter-chip,.hero-visual .floating-stat{animation:none!important}
+ .architecture-card img,.location-card img,.btn,.navcta,.bento-main,.bento-card,.benefit,.location-card,.next-grid article{transition:none!important}
+}
+
+</style>
+</head>
+<body>
+<div class="topnote">A PROPERTY OPPORTUNITY FEATURED BY KGM GROUP <b>· AHMEDABAD</b></div>
+<header><div class="wrap nav">
+ <a class="brand" href="#"><img src="assets/kgm-logo.webp" alt="KGM Group"><span>KGM GROUP</span></a>
+ <nav class="navlinks"><a href="#opportunity">Opportunity</a><a href="#highlights">Highlights</a><a href="#advertisement">Advertisement</a><a href="#faq">FAQs</a></nav>
+ <a class="navcta" href="#enquiry">Get details <span>↗</span></a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+ <div class="hero-copy">
+  <span class="pill"><i></i> A different perspective on property</span>
+  <h1>Make property work <em>smarter.</em></h1>
+  <p class="lede">Explore the investment opportunity featured in the KGM Group advertisement — with the headline numbers, rental proposition and key details in one place.</p>
+  <div class="hero-metrics">
+   <div class="metric"><b>₹38 L</b><span>Advertised investment</span></div>
+   <div class="metric"><b>₹28,500</b><span>Monthly rent shown</span></div>
+   <div class="metric"><b>9%</b><span>Return claim in ad*</span></div>
+  </div>
+  <div class="form-wrap" id="enquiry"><form class="lead-card" id="leadForm">
+   <div class="lead-copy"><b>Get the complete investment details</b><p>Share your details and continue directly on WhatsApp.</p></div>
+   <div class="lead-fields">
+    <input name="name" placeholder="Your name" autocomplete="name" aria-label="Your name" required>
+    <label class="phone-field"><span>+91</span><input name="phone" placeholder="10-digit mobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" autocomplete="tel-national" aria-label="10-digit mobile number" required></label>
+   </div>
+   <button class="btn" type="submit">Get details on WhatsApp <span>↗</span></button>
+   <div class="form-foot"><span>●</span> No payment or commitment required to enquire.</div>
+   <div class="consent">By continuing, you agree that KGM Group may contact you about this enquiry.</div>
+  </form></div>
+  <div class="micro">Figures and benefits are shown as advertised; ask for the written terms before deciding.</div>\n  <div class="hero-actions" style="margin-top:13px"><a class="subtle-link" href="#advertisement">Prefer to watch first? View the original ad ↓</a></div>
+ </div>
+ <div class="hero-visual hero-building">
+  <img class="building-main" src="assets/building-hero.webp" alt="Illustrative contemporary apartment building exterior" fetchpriority="high">
+  <div class="visual-shade"></div>
+  <div class="visual-tag">KGM GROUP <span>·</span> PROPERTY INVESTMENT</div>
+  <div class="floating-stat"><small>Monthly rent featured in ad</small><strong>₹28,500</strong><em>As advertised*</em></div>
+  <div class="presenter-chip"><img src="assets/presenter-campaign.jpg" alt="Presenter featured in the KGM Group advertisement"><span><b>Seen in the campaign</b><small>Watch the original ad below</small></span></div>
+  <div class="visual-bottom"><div><small>Start with clarity</small><b>Get the complete investment breakdown</b></div><span class="arrow">↗</span></div>
+  <div class="visual-caption">Illustrative property imagery · Not confirmed project photography</div>
+ </div>
+</div>
+</section>
+
+<section class="section" id="opportunity"><div class="wrap">
+ <div class="section-head reveal"><div><span class="eyebrow">The opportunity, at a glance</span><h2>Three numbers.<br><em>One conversation.</em></h2></div><p class="section-intro">The figures below are taken from the supplied advertisement. Use them as a starting point for a detailed discussion — not as independently verified outcomes.</p></div>
+ <div class="bento reveal">
+  <div class="bento-main"><small>Investment amount featured</small><strong>₹38,00,000</strong><p>Ask for the exact property details, ownership structure, payment milestones and complete documentation before making a decision.</p></div>
+  <div class="bento-side">
+   <div class="bento-card"><small>Monthly rent featured in ad</small><strong>₹28,500</strong><p>Understand the payer, start date, duration, payment schedule and conditions.</p></div>
+   <div class="bento-card"><small>Return language used in the ad</small><strong>9% assured*</strong><p>Request the calculation basis and all written conditions in the definitive agreement.</p></div>
+  </div>
+ </div>
+ <p class="note">*Advertisement claims only. Actual terms, availability, calculations, exclusions and legal enforceability must be verified in writing.</p>
+</div></section>
+
+<section class="section benefits" id="highlights"><div class="wrap benefit-grid">
+ <div class="benefit-image reveal"><img src="assets/building-detail.webp" alt="Illustrative contemporary residential architecture" loading="lazy"><div class="image-caption"><b>Look beyond the headline.</b>Confirm the actual building, facilities and inclusions for the specific property. <span>Illustrative visual.</span></div></div>
+ <div class="reveal"><span class="eyebrow">What the campaign mentions</span><h2>Details that deserve a <em>closer look.</em></h2><p class="section-intro">The advertisement also highlights ownership-related expenses and facilities. Ask the KGM Group team to explain each item and provide the applicable terms in writing. Property photos on this page are illustrative unless specifically identified as campaign footage.</p>
+  <div class="benefit-list">
+   <article class="benefit"><span class="num">01 / COSTS</span><b>No maintenance*</b><p>Confirm which charges are covered, by whom and for what period.</p></article>
+   <article class="benefit"><span class="num">02 / TAX</span><b>No property tax*</b><p>Clarify the legal responsibility, exclusions and statutory liabilities.</p></article>
+   <article class="benefit"><span class="num">03 / FACILITY</span><b>Wi-Fi facility</b><p>Ask whether connectivity is included and what service terms apply.</p></article>
+   <article class="benefit"><span class="num">04 / AMENITY</span><b>Library visual</b><p>Confirm whether this is part of the property or a shared facility.</p></article>
+  </div>
+ </div>
+</div></section>
+
+<section class="section architecture-section" id="architecture"><div class="wrap">
+ <div class="section-head reveal"><div><span class="eyebrow">A closer look at property</span><h2>Imagine the <em>possibilities.</em></h2></div><p class="section-intro">A visual moodboard to help set the scene. These are illustrative architectural images, not verified photographs of the advertised project.</p></div>
+ <div class="architecture-grid">
+  <article class="architecture-card architecture-large reveal"><img src="assets/building-garden.webp" alt="Illustrative apartment building with landscaped gardens" loading="lazy"><div class="architecture-label"><span>01 / ARCHITECTURE</span><b>Thoughtful building design</b></div></article>
+  <article class="architecture-card reveal"><img src="assets/building-detail.webp" alt="Illustrative modern apartment façade and balconies" loading="lazy"><div class="architecture-label"><span>02 / DETAILS</span><b>Contemporary exterior</b></div></article>
+  <article class="architecture-card reveal"><img src="assets/building-hero.webp" alt="Illustrative residential building with landscaped arrival" loading="lazy"><div class="architecture-label"><span>03 / SURROUNDINGS</span><b>Green, welcoming spaces</b></div></article>
+ </div>
+</div></section>
+
+<section class="section" id="advertisement"><div class="wrap video-grid">
+ <div class="video-copy reveal"><span class="eyebrow">The original campaign</span><h2>Seen the ad.<br><em>Now get clarity.</em></h2><p>Watch the original advertisement again, then ask for the exact project location, property details, rental arrangement and written documentation.</p><a class="btn" href="#enquiry">Ask KGM Group ↗</a></div>
+ <div class="video-box reveal"><video controls playsinline preload="metadata" poster="assets/presenter-campaign.jpg"><source src="assets/kgm-ad.mp4" type="video/mp4">Your browser does not support video playback.</video></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+ <div class="section-head reveal"><div><span class="eyebrow">Location references</span><h2>Ahmedabad, through the <em>campaign lens.</em></h2></div><p class="section-intro">These landmarks appear in the supplied advertisement. They are campaign references, not confirmation of the exact project address or distances.</p></div>
+ <div class="location-grid reveal">
+  <article class="location-card"><img src="assets/commerce-six-roads.jpg" alt="Commerce Six Roads visual from the campaign" loading="lazy"><div><b>Commerce Six Roads</b><p>Landmark reference featured in the advertisement.</p></div></article>
+  <article class="location-card"><img src="assets/gujarat-university.jpg" alt="Gujarat University visual from the campaign" loading="lazy"><div><b>Gujarat University</b><p>Landmark reference featured in the advertisement.</p></div></article>
+  <article class="location-card"><img src="assets/municipal-market.jpg" alt="Municipal Market visual from the campaign" loading="lazy"><div><b>Municipal Market</b><p>Landmark reference featured in the advertisement.</p></div></article>
+ </div>
+</div></section>
+
+<section class="section" id="next-steps"><div class="wrap">
+ <div class="section-head reveal"><div><span class="eyebrow">A simple next step</span><h2>Explore first.<br><em>Decide with clarity.</em></h2></div><p class="section-intro">A first enquiry should help you understand the offer, not pressure you into a decision.</p></div>
+ <div class="next-grid reveal">
+  <article><span>01</span><b>Request the details</b><p>Ask for the exact property address, specifications and availability.</p></article>
+  <article><span>02</span><b>Review the terms</b><p>Read the rental, return, maintenance, tax and payment terms in writing.</p></article>
+  <article><span>03</span><b>Verify independently</b><p>Review the documents and visit the property before making any payment.</p></article>
+ </div>
+</div></section>
+
+<section class="section" id="faq"><div class="wrap">
+ <div class="section-head reveal"><div><span class="eyebrow">Before you decide</span><h2>Good questions.<br><em>Clear answers.</em></h2></div><p class="section-intro">Use the first conversation to verify the details behind the offer, not just repeat the headline.</p></div>
+ <div class="faq-area reveal">
+  <div class="faq"><button type="button" aria-expanded="false"><span>Is ₹28,500 monthly rental income guaranteed?</span><span>＋</span></button><div class="answer">The advertisement highlights ₹28,500 per month. Ask for the written rental arrangement, payer details, start date, duration, conditions and remedies if payment is delayed or missed.</div></div>
+  <div class="faq"><button type="button" aria-expanded="false"><span>What does the advertised 9% assured return mean?</span><span>＋</span></button><div class="answer">Request the definitive agreement explaining the calculation basis, payment schedule, tenure, security (if any), exclusions and all conditions. Do not rely on a verbal assurance.</div></div>
+  <div class="faq"><button type="button" aria-expanded="false"><span>Are maintenance and property tax not payable?</span><span>＋</span></button><div class="answer">The advertisement says “no maintenance” and “no property tax”. Ask for a written breakdown of what is included, who bears each charge and any statutory exceptions or liabilities.</div></div>
+  <div class="faq"><button type="button" aria-expanded="false"><span>Where exactly is the property?</span><span>＋</span></button><div class="answer">The advertisement features Commerce Six Roads, Gujarat University and Municipal Market. Request the exact project address and arrange a site visit.</div></div>
+  <div class="faq"><button type="button" aria-expanded="false"><span>What should I review before paying?</span><span>＋</span></button><div class="answer">Request title and ownership documents, relevant approvals, project details, draft sale or rental agreement, payment schedule, tax and maintenance terms, and the written rental/return arrangement. Have documents independently reviewed by a qualified property lawyer and tax professional.</div></div>
+ </div>
+</div></section>
+
+<div class="wrap"><section class="final-cta"><div class="wrap final-inner"><div><h2>Clarity first.<br>Then your next move.</h2><p>Request the complete project details and written investment terms from KGM Group.</p></div><a class="btn" href="#enquiry">Get the details ↗</a></div></section></div>
+</main>
+<footer><div class="wrap">
+ <div class="footer-top"><div class="footer-brand"><img src="assets/kgm-logo.webp" alt="KGM Group"><div><b>KGM GROUP</b><small>Property investment opportunity · Ahmedabad</small></div></div><div class="phones"><a href="tel:+918511367325">+91 85113 67325</a><a href="tel:+918401541847">+91 84015 41847</a></div></div>
+ <div class="disclaimer">IMPORTANT INFORMATION: Investment amount, rental income, 9% assured return, maintenance and property-tax statements are reproduced from the supplied advertisement and have not been independently verified. This page is for enquiry and information only and does not constitute an offer, solicitation, financial advice or guarantee of returns. Figures are subject to the actual property, definitive written agreements, eligibility, applicable taxes, costs, risks and law. The exact project address, legal structure, approvals, tenure, payment terms and return conditions should be verified independently before making any payment or investment decision. No testimonials or third-party endorsements are presented because none were supplied.</div>
+</div></footer>
+<div class="mobile-bar"><a class="mobile-call" href="tel:+918511367325">Call KGM</a><a class="mobile-enquire" href="#enquiry">Get investment details ↗</a></div>
+<script>
+const WA_NUMBER="918511367325";
+document.getElementById("leadForm").addEventListener("submit",function(e){
+ e.preventDefault();if(!this.reportValidity())return;
+ const d=new FormData(this);
+ const msg=`Hello KGM Group, I saw your property investment advertisement and would like the complete details.\\n\\nName: ${d.get("name")}\\nMobile: +91 ${d.get("phone")}\\nPlease share the exact project location, property details, investment terms, rental arrangement and written documentation.`;
+ window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+});
+document.querySelectorAll(".faq button").forEach(btn=>btn.addEventListener("click",()=>{
+ const item=btn.closest(".faq");const open=item.classList.toggle("open");btn.setAttribute("aria-expanded",String(open));btn.lastElementChild.textContent=open?"−":"＋";
+}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script>
+</body></html>
